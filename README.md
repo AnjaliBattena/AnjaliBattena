@@ -66,7 +66,14 @@ A full-stack cricket match centre with interactive match features.
 
 **Technologies:** React | Java | Spring Boot | PostgreSQL
 
-🔗 [View Source Code](https://github.com/AnjaliBattena/Krikbuzz-Live)
+<p>
+<a href="https://github.com/AnjaliBattena/Krikbuzz-Live">
+<img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="REPLACE_WITH_KRIKBUZZ_FRONTEND_URL">
+<img src="https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</p>
 
 ---
 
@@ -81,7 +88,14 @@ An AI-powered application designed to predict student academic performance using
 
 **Technologies:** Python | Machine Learning | FastAPI | Spring Boot
 
-🔗 [View Source Code](https://github.com/AnjaliBattena/student-performance-predictor)
+<p>
+<a href="https://github.com/AnjaliBattena/student-performance-predictor">
+<img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="REPLACE_WITH_STUDENT_PREDICTOR_FRONTEND_URL">
+<img src="https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</p>
 
 ---
 

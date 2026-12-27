@@ -25,7 +25,7 @@
 - 💻 Aspiring Java Full Stack Developer.
 - 🌱 Learning Data Structures and Algorithms.
 - 🚀 Building real-world full-stack applications.
-- 🤖 Exploring AI-powered applications.
+- 🤖 Exploring AI and Machine Learning.
 - 🎯 Preparing for Software Developer opportunities.
 
 ---
@@ -48,15 +48,15 @@
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=AnjaliBattena&repo=Krikbuzz-Live&theme=tokyonight&hide_border=true" width="49%"/>
 </a>
 
-<a href="https://github.com/AnjaliBattena/CampusConnect">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AnjaliBattena&repo=CampusConnect&theme=tokyonight&hide_border=true" width="49%"/>
+<a href="https://github.com/AnjaliBattena/student-performance-predictor">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AnjaliBattena&repo=student-performance-predictor&theme=tokyonight&hide_border=true" width="49%"/>
 </a>
 
 </div>
 
-### 🏏 Krikbuzz Live
+### 🏏 1. Krikbuzz Live
 
-Full-stack cricket match centre.
+A full-stack cricket match centre with interactive match features.
 
 - Live-style cricket score updates.
 - Ball-by-ball commentary.
@@ -68,20 +68,20 @@ Full-stack cricket match centre.
 
 🔗 [View Source Code](https://github.com/AnjaliBattena/Krikbuzz-Live)
 
-### 🎓 CampusConnect
+---
 
-Campus placement management platform.
+### 🤖 2. Student Performance Predictor
 
-- Student and admin authentication.
-- Student profile management.
-- Company and job management.
-- Placement application tracking.
-- Dashboard and reports.
-- Resume upload and download.
+An AI-powered application designed to predict student academic performance using machine learning.
 
-**Technologies:** React | Java | Spring Boot | PostgreSQL
+- Student performance prediction.
+- Machine learning integration.
+- Backend API development.
+- Full-stack application architecture.
 
-🔗 [View Source Code](https://github.com/AnjaliBattena/CampusConnect)
+**Technologies:** Python | Machine Learning | FastAPI | Spring Boot
+
+🔗 [View Source Code](https://github.com/AnjaliBattena/student-performance-predictor)
 
 ---
 
@@ -117,6 +117,7 @@ Campus placement management platform.
 - Solve more coding problems.
 - Build production-ready applications.
 - Improve Spring Boot knowledge.
+- Explore AI and Machine Learning.
 - Become a skilled Software Developer.
 
 ---

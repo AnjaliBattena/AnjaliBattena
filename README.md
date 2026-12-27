@@ -8,9 +8,11 @@
 <a href="https://github.com/AnjaliBattena">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
+
 <a href="https://www.linkedin.com/in/anjali-battena">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
+
 <a href="mailto:battenaanjali@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
@@ -66,14 +68,7 @@ A full-stack cricket match centre with interactive match features.
 
 **Technologies:** React | Java | Spring Boot | PostgreSQL
 
-<p>
-<a href="https://github.com/AnjaliBattena/Krikbuzz-Live">
-<img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="REPLACE_WITH_KRIKBUZZ_FRONTEND_URL">
-<img src="https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-</p>
+🔗 [GitHub Source Code](https://github.com/AnjaliBattena/Krikbuzz-Live)
 
 ---
 
@@ -88,14 +83,7 @@ An AI-powered application designed to predict student academic performance using
 
 **Technologies:** Python | Machine Learning | FastAPI | Spring Boot
 
-<p>
-<a href="https://github.com/AnjaliBattena/student-performance-predictor">
-<img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="REPLACE_WITH_STUDENT_PREDICTOR_FRONTEND_URL">
-<img src="https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-</p>
+🔗 [GitHub Source Code](https://github.com/AnjaliBattena/student-performance-predictor)
 
 ---
 
